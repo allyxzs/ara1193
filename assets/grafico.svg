@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Support coverage per role, garden beds">
+<rect width="880" height="460" fill="#0c1510"/>
+<text x="70" y="36" fill="#eef6ea" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1193 · Healthy Relationships Support — coverage per role</text>
+<text x="70" y="58" fill="#93ad97" font-family="system-ui,sans-serif" font-size="13">Fictional demo network · 2026-12-17 · coverage index 55.93/100 · sprouts = people in the bed</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="384.0" x2="850" y2="384.0" stroke="#223528" stroke-width="1"/><text x="60" y="388.0" fill="#93ad97" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="305.5" x2="850" y2="305.5" stroke="#223528" stroke-width="1"/><text x="60" y="309.5" fill="#93ad97" font-size="12" text-anchor="end">25</text>
+<line x1="70" y1="227.0" x2="850" y2="227.0" stroke="#223528" stroke-width="1"/><text x="60" y="231.0" fill="#93ad97" font-size="12" text-anchor="end">50</text>
+<line x1="70" y1="148.5" x2="850" y2="148.5" stroke="#223528" stroke-width="1"/><text x="60" y="152.5" fill="#93ad97" font-size="12" text-anchor="end">75</text>
+<line x1="70" y1="70.0" x2="850" y2="70.0" stroke="#223528" stroke-width="1"/><text x="60" y="74.0" fill="#93ad97" font-size="12" text-anchor="end">100</text>
+<rect x="106.0" y="120.2" width="84.0" height="263.8" rx="10" fill="#a8c3a0"/>
+<path d="M 128.0 120.2 q -7 -12 -14 -13 q 2 11 14 13 M 128.0 120.2 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="128.0" y1="120.2" x2="128.0" y2="132.2" stroke="#cfe3c8" stroke-width="2"/>
+<path d="M 148.0 120.2 q -7 -12 -14 -13 q 2 11 14 13 M 148.0 120.2 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="148.0" y1="120.2" x2="148.0" y2="132.2" stroke="#cfe3c8" stroke-width="2"/>
+<path d="M 168.0 120.2 q -7 -12 -14 -13 q 2 11 14 13 M 168.0 120.2 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="168.0" y1="120.2" x2="168.0" y2="132.2" stroke="#cfe3c8" stroke-width="2"/>
+
+<text x="148.0" y="94.2" fill="#eef6ea" font-size="15" font-weight="bold" text-anchor="middle">84</text>
+<text x="148.0" y="410" fill="#d7e8d2" font-size="13.5" text-anchor="middle">listen</text>
+<text x="148.0" y="430" fill="#93ad97" font-size="11" text-anchor="middle">strong · 3 people</text>
+<rect x="262.0" y="163.2" width="84.0" height="220.8" rx="10" fill="#a8c3a0"/>
+<path d="M 284.0 163.2 q -7 -12 -14 -13 q 2 11 14 13 M 284.0 163.2 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="284.0" y1="163.2" x2="284.0" y2="175.2" stroke="#cfe3c8" stroke-width="2"/>
+<path d="M 304.0 163.2 q -7 -12 -14 -13 q 2 11 14 13 M 304.0 163.2 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="304.0" y1="163.2" x2="304.0" y2="175.2" stroke="#cfe3c8" stroke-width="2"/>
+<path d="M 324.0 163.2 q -7 -12 -14 -13 q 2 11 14 13 M 324.0 163.2 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="324.0" y1="163.2" x2="324.0" y2="175.2" stroke="#cfe3c8" stroke-width="2"/>
+
+<text x="304.0" y="137.2" fill="#eef6ea" font-size="15" font-weight="bold" text-anchor="middle">70.33</text>
+<text x="304.0" y="410" fill="#d7e8d2" font-size="13.5" text-anchor="middle">practical</text>
+<text x="304.0" y="430" fill="#93ad97" font-size="11" text-anchor="middle">strong · 3 people</text>
+<rect x="418.0" y="262.6" width="84.0" height="121.4" rx="10" fill="#d9c27a"/>
+<path d="M 450.0 262.6 q -7 -12 -14 -13 q 2 11 14 13 M 450.0 262.6 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="450.0" y1="262.6" x2="450.0" y2="274.6" stroke="#cfe3c8" stroke-width="2"/>
+<path d="M 470.0 262.6 q -7 -12 -14 -13 q 2 11 14 13 M 470.0 262.6 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="470.0" y1="262.6" x2="470.0" y2="274.6" stroke="#cfe3c8" stroke-width="2"/>
+
+<text x="460.0" y="236.6" fill="#eef6ea" font-size="15" font-weight="bold" text-anchor="middle">38.67</text>
+<text x="460.0" y="410" fill="#d7e8d2" font-size="13.5" text-anchor="middle">advice</text>
+<text x="460.0" y="430" fill="#93ad97" font-size="11" text-anchor="middle">thin · 2 people</text>
+<rect x="574.0" y="111.9" width="84.0" height="272.1" rx="10" fill="#a8c3a0"/>
+<path d="M 596.0 111.9 q -7 -12 -14 -13 q 2 11 14 13 M 596.0 111.9 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="596.0" y1="111.9" x2="596.0" y2="123.9" stroke="#cfe3c8" stroke-width="2"/>
+<path d="M 616.0 111.9 q -7 -12 -14 -13 q 2 11 14 13 M 616.0 111.9 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="616.0" y1="111.9" x2="616.0" y2="123.9" stroke="#cfe3c8" stroke-width="2"/>
+<path d="M 636.0 111.9 q -7 -12 -14 -13 q 2 11 14 13 M 636.0 111.9 q 7 -12 14 -13 q -2 11 -14 13" fill="#cfe3c8" opacity="0.9"/><line x1="636.0" y1="111.9" x2="636.0" y2="123.9" stroke="#cfe3c8" stroke-width="2"/>
+
+<text x="616.0" y="85.9" fill="#eef6ea" font-size="15" font-weight="bold" text-anchor="middle">86.67</text>
+<text x="616.0" y="410" fill="#d7e8d2" font-size="13.5" text-anchor="middle">company</text>
+<text x="616.0" y="430" fill="#93ad97" font-size="11" text-anchor="middle">strong · 3 people</text>
+<rect x="730.0" y="377.7" width="84.0" height="6.3" rx="10" fill="#5b6b5e"/>
+
+<text x="772.0" y="370.0" fill="#d9c27a" font-size="12" text-anchor="middle">empty bed</text>
+<text x="772.0" y="358.0" fill="#eef6ea" font-size="15" font-weight="bold" text-anchor="middle">0</text>
+<text x="772.0" y="410" fill="#d7e8d2" font-size="13.5" text-anchor="middle">emergency</text>
+<text x="772.0" y="430" fill="#93ad97" font-size="11" text-anchor="middle">gap · 0 people</text>
+</g>
+</svg>

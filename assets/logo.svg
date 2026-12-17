@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1193 logo: sprouts in a garden arch">
+  <rect width="240" height="240" rx="44" fill="#0b130e"/>
+  <path d="M48 208 V118 a72 72 0 0 1 144 0 V208" fill="none" stroke="#a8c3a0" stroke-width="7"/>
+  <path d="M48 208 H192" stroke="#463625" stroke-width="14" stroke-linecap="round"/>
+  <g stroke="#b7e4a8" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M84 200 V150"/>
+    <path d="M120 200 V128"/>
+    <path d="M156 200 V158"/>
+  </g>
+  <g fill="#a8c3a0">
+    <path d="M84 152 q-26 -4 -32 -30 q26 2 32 30Z"/>
+    <path d="M84 152 q26 -4 32 -30 q-26 2 -32 30Z" fill="#7fae8b"/>
+    <path d="M120 130 q-30 -5 -37 -35 q30 3 37 35Z"/>
+    <path d="M120 130 q30 -5 37 -35 q-30 3 -37 35Z" fill="#b7e4a8"/>
+    <path d="M156 160 q-22 -3 -27 -25 q22 2 27 25Z" fill="#7fae8b"/>
+    <path d="M156 160 q22 -3 27 -25 q-22 2 -27 25Z"/>
+  </g>
+  <circle cx="120" cy="76" r="9" fill="#d9c27a"/>
+</svg>
