@@ -1,0 +1,9 @@
+{
+  "people": [
+    { "name": "Maya", "roles": ["listen", "company"], "availability": 5, "daysSinceContact": 3 },
+    { "name": "Leo", "roles": ["practical"], "availability": 4, "daysSinceContact": 10 },
+    { "name": "Ana", "roles": ["advice", "listen"], "availability": 4, "daysSinceContact": 40 },
+    { "name": "Priya", "roles": ["practical", "emergency"], "availability": 5, "daysSinceContact": 65 },
+    { "name": "Sam", "roles": ["company"], "availability": 3, "daysSinceContact": 6 }
+  ]
+}
